@@ -1,8 +1,8 @@
 // Centered Pyramid: Given n = 4, print a centered pyramid of stars using leading spaces
 // (row 1 has 1 star, row 2 has 3 stars, row 3 has 5 stars, row 4 has 7 stars).
 
-function centeredPyramid(n: number) {
-  if (!n)
+async function centeredPyramid(n: number) {
+  if (n < 1 || !Number.isInteger(n))
     console.log(
       "Passed argument is not a natural number, hence cannot be printed in star pattern",
     );

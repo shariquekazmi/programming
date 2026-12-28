@@ -1,7 +1,7 @@
 // Inverted Right-Angled Triangle: Given n = 4, print n stars on row 1, n − 1 on row 2, down to 1 star on the last row
 
-function pattern(n: number) {
-  if (!n)
+async function pattern(n: number) {
+  if (n < 1 || !Number.isInteger(n))
     console.log(
       "Passed argument is not a natural number, hence cannot be printed in star pattern",
     );

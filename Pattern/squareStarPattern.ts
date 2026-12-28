@@ -1,7 +1,7 @@
 // Solid Square: Given n = 4, print a 4 × 4 grid of *.
 
-function star(n) {
-  if (!n)
+async function solidSquare(n: number) {
+  if (n < 1 || !Number.isInteger(n))
     console.log(
       "Passed argument is not a natural number, hence cannot be printed in star pattern",
     );
@@ -15,4 +15,4 @@ function star(n) {
   }
 }
 
-star(6);
+solidSquare(6);
