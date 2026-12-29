@@ -15,4 +15,4 @@ async function numberPattern(n: number) {
   }
 }
 
-pattern(0);
+numberPattern(0);
