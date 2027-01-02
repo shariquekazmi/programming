@@ -14,22 +14,29 @@ function reverseString(str: string) {
     chars[i] = str[i];
   }
 
-  //Swap logic
-  for (let i = 0; i < chars.length; i++) {
-    let start = i;
-    let end = chars.length - 1;
+  let start = 0;
+  let end = chars.length - 1;
 
-    let temp = start;
-    console.log(temp);
-    start = end;
-    end = temp;
+  //Swap logic
+  for (let i = 0; start < end; i++) {
+    let temp = chars[start];
+    console.log("temp", temp);
+    chars[start] = chars[end];
+    console.log("start", chars[start]);
+    chars[end] = temp;
+    console.log("end", chars[end]);
 
     start++;
     end--;
   }
 
-  console.log(chars);
-  return str;
+  let reversed = "";
+  for (let i = 0; i < chars.length; i++) {
+    reversed += chars[i];
+  }
+
+  console.log(reversed);
+  return reversed;
 }
 
 reverseString("Hello");
